@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "age": "23",
+      "name": "Ervin Howell",
+      "username": "Antonette",
+      "email": "Shanna@melissa.tv"
+    },
+    {
+      "id": "3",
+      "age": "26",
+      "name": "Clementine Bauch",
+      "username": "Samantha",
+      "email": "Nathan@yesenia.net"
+    },
+    {
+      "id": "4",
+      "age": "33",
+      "name": "Patricia Lebsack",
+      "username": "Karianne",
+      "email": "Julianne.OConner@kory.org"
+    },
+    {
+      "id": "5ab8",
+      "name": "Jesse Koch",
+      "username": "tyhyvo",
+      "email": "vaqowecyx@mailinator.com",
+      "age": 22
+    },
+    {
+      "id": "edd1",
+      "name": "Heidi Rollins",
+      "username": "qicizolic",
+      "email": "piwavy@mailinator.com",
+      "age": 12
+    }
+  ]
+}
